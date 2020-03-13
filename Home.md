@@ -5,4 +5,4 @@ Members:
 2. Yinghao Fu
 3. Cedric Hurst - Team Lead
 4. Jeffery Rhee
-5. Breanna James
+5. Breanna James (12)
