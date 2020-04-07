@@ -21,13 +21,11 @@ I Fields and Objects Needed
 	    * Delivered 
 	    * In Transit
 	    * Missing
-	
+
+
 II Accountability- Phase 1
+        
         1. Breanna/Jeffrey- will work on getting the Contacts to show on the Account
            * fields needed: email(through contact), mailing address, phone, first/last name
         2. Sergio-  allow users to track their package and see package details.
         3. Cedric- See a list of past deliveries, see a list of packages in shipping.
-
-
-
-
