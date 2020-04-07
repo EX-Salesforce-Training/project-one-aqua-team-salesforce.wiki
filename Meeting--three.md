@@ -1,4 +1,4 @@
-3/20/20
+March 20, 2020
 
 AquaTeamSalesforce members all created a new playground in Salesforce so we could pull data cleanly to Visual Studio to post on Git. We discussed uniformity and naming-best practices for objects.
 
