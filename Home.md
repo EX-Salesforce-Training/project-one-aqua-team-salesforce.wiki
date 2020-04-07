@@ -4,5 +4,5 @@ Members:
 1. Jeffrey Rhee
 2. Cedric Hurst - Team Lead
 3. Sergio Ramirez - Scrum Master 
-4. Breanna James - Scribe
+4. Breanna James
 
