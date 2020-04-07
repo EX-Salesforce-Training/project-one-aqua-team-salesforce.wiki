@@ -1,9 +1,8 @@
 Welcome to the project-one-aqua-team-salesforce wiki!
 
 Members: 
-1. Sergio Ramirez - Scrum Master
+1. Jeffery Rhee
 2. Cedric Hurst - Team Lead
-3. Jeffery Rhee - (Asian)
-4. Breanna James - (scribe)
+3. Sergio Ramirez - Scrum Master 
+4. Breanna James - Scribe
 
-* Yinghao Fu - (was stolen)
